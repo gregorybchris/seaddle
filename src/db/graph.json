@@ -3967,6 +3967,22 @@
       "note": "View at Discovery Park Lighthouse (West Point Light)",
       "at": 0.9981437263183058,
       "coord": [-122.433969, 47.661462]
+    },
+    {
+      "id": "p045",
+      "segment": "s028",
+      "kind": "hazard",
+      "note": "Bike lane ends and cars do not stop!",
+      "at": 0.4304493216797581,
+      "coord": [-122.210396, 47.703423]
+    },
+    {
+      "id": "p046",
+      "segment": "s107",
+      "kind": "hazard",
+      "note": "Bike lane going NW ends abruptly, beware of cars",
+      "at": 0.5089252089222187,
+      "coord": [-122.298497, 47.641219]
     }
   ]
 }
