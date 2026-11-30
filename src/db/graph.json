@@ -705,6 +705,21 @@
       "id": "n156",
       "name": null,
       "coord": [-122.210171, 47.695949]
+    },
+    {
+      "id": "n157",
+      "name": null,
+      "coord": [-122.302289, 47.590344]
+    },
+    {
+      "id": "n158",
+      "name": null,
+      "coord": [-122.316542, 47.594326]
+    },
+    {
+      "id": "n159",
+      "name": null,
+      "coord": [-122.312583, 47.560514]
     }
   ],
   "segments": [
@@ -1649,22 +1664,6 @@
       "steepness": "flat",
       "protection": "unprotected",
       "surroundings": "plain",
-      "reviewed": true,
-      "crossing": null
-    },
-    {
-      "id": "s074",
-      "from": "n093",
-      "to": "n092",
-      "source": {
-        "track": "2026-06-03-morning-ride",
-        "startIndex": 4129,
-        "endIndex": 4000
-      },
-      "name": "Judkins",
-      "steepness": "rolling",
-      "protection": "bikePath",
-      "surroundings": "pleasant",
       "reviewed": true,
       "crossing": null
     },
@@ -3806,6 +3805,102 @@
         "endIndex": 3322
       },
       "name": "Juanita Wetlands Road",
+      "steepness": "rolling",
+      "protection": "bikeLane",
+      "surroundings": "plain",
+      "reviewed": true,
+      "crossing": null
+    },
+    {
+      "id": "s223",
+      "from": "n093",
+      "to": "n157",
+      "source": {
+        "track": "2026-06-03-morning-ride",
+        "startIndex": 4129,
+        "endIndex": 4041
+      },
+      "name": "Judkins N",
+      "steepness": "rolling",
+      "protection": "bikePath",
+      "surroundings": "pleasant",
+      "reviewed": true,
+      "crossing": null
+    },
+    {
+      "id": "s224",
+      "from": "n157",
+      "to": "n092",
+      "source": {
+        "track": "2026-06-03-morning-ride",
+        "startIndex": 4041,
+        "endIndex": 4000
+      },
+      "name": "Judkins S",
+      "steepness": "rolling",
+      "protection": "bikePath",
+      "surroundings": "pleasant",
+      "reviewed": true,
+      "crossing": null
+    },
+    {
+      "id": "s225",
+      "from": "n157",
+      "to": "n158",
+      "source": {
+        "track": "bikes-on-the-boulevard",
+        "startIndex": 2641,
+        "endIndex": 2807
+      },
+      "name": "Daejeon Park",
+      "steepness": "rolling",
+      "protection": "bikeLane",
+      "surroundings": "plain",
+      "reviewed": true,
+      "crossing": null
+    },
+    {
+      "id": "s226",
+      "from": "n158",
+      "to": "n159",
+      "source": {
+        "track": "2026-11-21-lunch-ride",
+        "startIndex": 3188,
+        "endIndex": 2807
+      },
+      "name": "15th Ave S",
+      "steepness": "rolling",
+      "protection": "unprotected",
+      "surroundings": "plain",
+      "reviewed": true,
+      "crossing": null
+    },
+    {
+      "id": "s227",
+      "from": "n159",
+      "to": "n116",
+      "source": {
+        "track": "2026-11-21-lunch-ride",
+        "startIndex": 2807,
+        "endIndex": 2254
+      },
+      "name": "Chief Sealth Trail",
+      "steepness": "rolling",
+      "protection": "bikePath",
+      "surroundings": "pleasant",
+      "reviewed": true,
+      "crossing": null
+    },
+    {
+      "id": "s228",
+      "from": "n159",
+      "to": "n104",
+      "source": {
+        "track": "seward-chief-sealth",
+        "startIndex": 2130,
+        "endIndex": 1698
+      },
+      "name": "Genesee Park",
       "steepness": "rolling",
       "protection": "bikeLane",
       "surroundings": "plain",
