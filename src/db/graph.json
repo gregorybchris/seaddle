@@ -675,6 +675,36 @@
       "id": "n149",
       "name": null,
       "coord": [-122.403602, 47.658393]
+    },
+    {
+      "id": "n150",
+      "name": null,
+      "coord": [-122.21041, 47.70409]
+    },
+    {
+      "id": "n152",
+      "name": null,
+      "coord": [-122.237806, 47.708795]
+    },
+    {
+      "id": "n153",
+      "name": null,
+      "coord": [-122.244207, 47.728078]
+    },
+    {
+      "id": "n154",
+      "name": null,
+      "coord": [-122.249973, 47.758179]
+    },
+    {
+      "id": "n155",
+      "name": null,
+      "coord": [-122.210363, 47.702639]
+    },
+    {
+      "id": "n156",
+      "name": null,
+      "coord": [-122.210171, 47.695949]
     }
   ],
   "segments": [
@@ -995,38 +1025,6 @@
       "steepness": "flat",
       "protection": "bikePath",
       "surroundings": "beautiful",
-      "reviewed": true,
-      "crossing": null
-    },
-    {
-      "id": "s027",
-      "from": "n027",
-      "to": "n042",
-      "source": {
-        "track": "afternoon-ride",
-        "startIndex": 1748,
-        "endIndex": 2222
-      },
-      "name": "Burke Gilman Through Kenmore",
-      "steepness": "flat",
-      "protection": "bikePath",
-      "surroundings": "pleasant",
-      "reviewed": true,
-      "crossing": null
-    },
-    {
-      "id": "s028",
-      "from": "n042",
-      "to": "n043",
-      "source": {
-        "track": "north-lake-washington",
-        "startIndex": 2158,
-        "endIndex": 3239
-      },
-      "name": "Bothell through Kirkland to Bellevue",
-      "steepness": "flat",
-      "protection": "unprotected",
-      "surroundings": "pleasant",
       "reviewed": true,
       "crossing": null
     },
@@ -3637,6 +3635,182 @@
       "protection": "unprotected",
       "surroundings": "beautiful",
       "reviewed": true
+    },
+    {
+      "id": "s212",
+      "from": "n027",
+      "to": "n154",
+      "source": {
+        "track": "afternoon-ride",
+        "startIndex": 1748,
+        "endIndex": 1977
+      },
+      "name": "Lake Forest Park to Kenmore",
+      "steepness": "flat",
+      "protection": "bikePath",
+      "surroundings": "pleasant",
+      "reviewed": true,
+      "crossing": null
+    },
+    {
+      "id": "s213",
+      "from": "n154",
+      "to": "n042",
+      "source": {
+        "track": "afternoon-ride",
+        "startIndex": 1977,
+        "endIndex": 2222
+      },
+      "name": "Kenmore to Bothell",
+      "steepness": "flat",
+      "protection": "bikePath",
+      "surroundings": "pleasant",
+      "reviewed": true,
+      "crossing": null
+    },
+    {
+      "id": "s214",
+      "from": "n042",
+      "to": "n150",
+      "source": {
+        "track": "north-lake-washington",
+        "startIndex": 2158,
+        "endIndex": 2611
+      },
+      "name": "Bothell to Juanita Wetlands",
+      "steepness": "steep",
+      "protection": "bikeLane",
+      "surroundings": "pleasant",
+      "reviewed": true,
+      "crossing": null
+    },
+    {
+      "id": "s215",
+      "from": "n150",
+      "to": "n155",
+      "source": {
+        "track": "north-lake-washington",
+        "startIndex": 2611,
+        "endIndex": 2624
+      },
+      "name": "Juanita Wetlands Entrance",
+      "steepness": "flat",
+      "protection": "unprotected",
+      "surroundings": "plain",
+      "reviewed": true,
+      "crossing": null
+    },
+    {
+      "id": "s216",
+      "from": "n155",
+      "to": "n156",
+      "source": {
+        "track": "north-lake-washington",
+        "startIndex": 2624,
+        "endIndex": 2674
+      },
+      "name": "Juanita Wetlands",
+      "steepness": "flat",
+      "protection": "bikePath",
+      "surroundings": "beautiful",
+      "reviewed": true,
+      "crossing": null
+    },
+    {
+      "id": "s217",
+      "from": "n156",
+      "to": "n043",
+      "source": {
+        "track": "north-lake-washington",
+        "startIndex": 2674,
+        "endIndex": 3239
+      },
+      "name": "Kirkland to Bellevue",
+      "steepness": "steep",
+      "protection": "bikeLane",
+      "surroundings": "pleasant",
+      "reviewed": true,
+      "crossing": null
+    },
+    {
+      "id": "s218",
+      "from": "n154",
+      "to": "n153",
+      "source": {
+        "track": "2026-11-28-morning-ride",
+        "startIndex": 2369,
+        "endIndex": 2746
+      },
+      "name": "Juanita Drive North",
+      "steepness": "steep",
+      "protection": "bikeLane",
+      "surroundings": "pleasant",
+      "reviewed": true,
+      "crossing": null
+    },
+    {
+      "id": "s219",
+      "from": "n153",
+      "to": "n152",
+      "source": {
+        "track": "2026-11-28-morning-ride",
+        "startIndex": 2746,
+        "endIndex": 2959
+      },
+      "name": "Juanita Drive Center",
+      "steepness": "steep",
+      "protection": "bikeLane",
+      "surroundings": "pleasant",
+      "reviewed": true,
+      "crossing": null
+    },
+    {
+      "id": "s220",
+      "from": "n152",
+      "to": "n150",
+      "source": {
+        "track": "2026-11-28-morning-ride",
+        "startIndex": 2959,
+        "endIndex": 3236
+      },
+      "name": "Juanita Drive South",
+      "steepness": "steep",
+      "protection": "bikeLane",
+      "surroundings": "pleasant",
+      "reviewed": true,
+      "crossing": null
+    },
+    {
+      "id": "s221",
+      "from": "n153",
+      "to": "n152",
+      "source": {
+        "track": "2026-10-10-afternoon-ride",
+        "startIndex": 2369,
+        "endIndex": 2921
+      },
+      "name": "Bastyr University",
+      "steepness": "steep",
+      "protection": "unprotected",
+      "surroundings": "beautiful",
+      "reviewed": true,
+      "crossing": null
+    },
+    {
+      "id": "s222",
+      "from": "n155",
+      "to": "n156",
+      "source": {
+        "track": "2026-11-28-morning-ride",
+        "startIndex": 3251,
+        "endIndex": 3322
+      },
+      "name": "Juanita Wetlands Road",
+      "steepness": "rolling",
+      "protection": "bikeLane",
+      "surroundings": "plain",
+      "reviewed": true,
+      "crossing": null
     }
   ],
   "pins": [
@@ -3762,18 +3936,18 @@
     },
     {
       "id": "p017",
-      "segment": "s028",
+      "segment": "s217",
       "kind": "restStop",
       "note": "A couple benches and picnic tables",
-      "at": 0.8388549530845876,
+      "at": 0.680038382045755,
       "coord": [-122.206344, 47.660139]
     },
     {
       "id": "p019",
-      "segment": "s028",
+      "segment": "s216",
       "kind": "viewpoint",
       "note": "Slow down for pedestrians and take in the view",
-      "at": 0.4521305315628603,
+      "at": 0.2502803281211241,
       "coord": [-122.210363, 47.700964]
     },
     {
@@ -3786,10 +3960,10 @@
     },
     {
       "id": "p021",
-      "segment": "s027",
+      "segment": "s212",
       "kind": "drinkingWater",
       "note": "This fountain could be cleaner, but it does have water",
-      "at": 0.05918054274900286,
+      "at": 0.12898681784461782,
       "coord": [-122.276573, 47.753283]
     },
     {
@@ -3970,10 +4144,10 @@
     },
     {
       "id": "p045",
-      "segment": "s028",
+      "segment": "s215",
       "kind": "hazard",
       "note": "Bike lane ends and cars do not stop!",
-      "at": 0.4304493216797581,
+      "at": 0.4596061279799434,
       "coord": [-122.210396, 47.703423]
     },
     {
@@ -3983,6 +4157,30 @@
       "note": "Bike lane going NW ends abruptly, beware of cars",
       "at": 0.5089252089222187,
       "coord": [-122.298497, 47.641219]
+    },
+    {
+      "id": "p047",
+      "segment": "s049",
+      "kind": "hazard",
+      "note": "Cross traffic does not stop at the bottom of this hill. Come to a full stop!",
+      "at": 0.08145896174481537,
+      "coord": [-122.324539, 47.770339]
+    },
+    {
+      "id": "p048",
+      "segment": "s217",
+      "kind": "hazard",
+      "note": "Be cautious of car doors here when headed south.",
+      "at": 0.5803595493248446,
+      "coord": [-122.207015, 47.665785]
+    },
+    {
+      "id": "p049",
+      "segment": "s217",
+      "kind": "hazard",
+      "note": "Be cautious of cars turning right here",
+      "at": 0.3801300106288427,
+      "coord": [-122.207272, 47.676526]
     }
   ]
 }
