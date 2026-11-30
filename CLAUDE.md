@@ -59,7 +59,12 @@ source rides start at the author's home, so they never leave the machine. Tests
 use `test-fixtures/sample-loop.gpx` instead, and `pnpm build` compiles the
 committed graph rather than the rides it was cut from — so a fresh clone works
 without them. Anything touching the admin's candidate finder or extraction,
-though, has no real data to run against locally.
+though, has no real data to run against locally. To add a ride where they _are_
+present, name it `YYYY-MM-DD-<words>-ride.gpx` (the date from its own `<time>`)
+so its derived slug stays unique and sortable, drop it in `src-gpx/`, and run
+`pnpm gpx:import` — which rebuilds all of `src/db/tracks/`, not just the new
+file — then cut segments from it in the admin. README's Admin section has the
+longer version.
 
 **The admin's security model is that it doesn't ship.** `import.meta.env.DEV` is
 a build-time literal, so the admin page, its API, and everything they import are

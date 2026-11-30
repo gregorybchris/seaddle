@@ -79,11 +79,16 @@ way:
 `import.meta.env.DEV` is a build-time literal, so the page and its API stay out
 of the production bundle entirely.
 
-The graph is cut from GPX rides. Put your own in `src-gpx/` and run
-`pnpm gpx:import`, which resamples every ride to a 15 m maximum vertex spacing
-and filters its elevation: drawn routes (Mapometer) and GPS recordings (Strava)
-both go in, and everything downstream treats them alike, because a sampled
-terrain model is noisy in much the same way a GPS is.
+The graph is cut from GPX rides. Drop a ride into `src-gpx/` named
+`YYYY-MM-DD-<words>-ride.gpx` — the date is the one in the file's own `<time>` —
+because the filename becomes the ride's slug, and every segment later cut from
+the ride references that slug, so it has to be stable and unique (import aborts
+if two names slugify alike). Then run `pnpm gpx:import`, which rebuilds all of
+`src/db/tracks/` from scratch — every file in `src-gpx/`, not just the new one —
+resampling each ride to a 15 m maximum vertex spacing and filtering its
+elevation: drawn routes (Mapometer) and GPS recordings (Strava) both go in, and
+everything downstream treats them alike, because a sampled terrain model is
+noisy in much the same way a GPS is.
 
 Building the graph on top of those rides goes junctions first, segments second:
 
