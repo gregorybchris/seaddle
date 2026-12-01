@@ -720,6 +720,16 @@
       "id": "n159",
       "name": null,
       "coord": [-122.312583, 47.560514]
+    },
+    {
+      "id": "n160",
+      "name": null,
+      "coord": [-122.396032, 47.698786]
+    },
+    {
+      "id": "n161",
+      "name": null,
+      "coord": [-122.366188, 47.701475]
     }
   ],
   "segments": [
@@ -1248,22 +1258,6 @@
       "steepness": "flat",
       "protection": "unprotected",
       "surroundings": "plain",
-      "reviewed": true,
-      "crossing": null
-    },
-    {
-      "id": "s042",
-      "from": "n069",
-      "to": "n013",
-      "source": {
-        "track": "2026-07-25-afternoon-ride",
-        "startIndex": 1078,
-        "endIndex": 1390
-      },
-      "name": "Golden Gardens Ascent Alt",
-      "steepness": "rolling",
-      "protection": "bikeLane",
-      "surroundings": "beautiful",
       "reviewed": true,
       "crossing": null
     },
@@ -3152,7 +3146,7 @@
       "steepness": "flat",
       "protection": "unprotected",
       "surroundings": "plain",
-      "reviewed": false,
+      "reviewed": true,
       "crossing": null
     },
     {
@@ -3232,7 +3226,7 @@
       "steepness": "flat",
       "protection": "unprotected",
       "surroundings": "plain",
-      "reviewed": false,
+      "reviewed": true,
       "crossing": null
     },
     {
@@ -3248,7 +3242,7 @@
       "steepness": "flat",
       "protection": "unprotected",
       "surroundings": "plain",
-      "reviewed": false,
+      "reviewed": true,
       "crossing": null
     },
     {
@@ -3264,7 +3258,7 @@
       "steepness": "flat",
       "protection": "unprotected",
       "surroundings": "plain",
-      "reviewed": false,
+      "reviewed": true,
       "crossing": null
     },
     {
@@ -3296,7 +3290,7 @@
       "steepness": "flat",
       "protection": "unprotected",
       "surroundings": "plain",
-      "reviewed": false,
+      "reviewed": true,
       "crossing": null
     },
     {
@@ -3312,7 +3306,7 @@
       "steepness": "flat",
       "protection": "unprotected",
       "surroundings": "plain",
-      "reviewed": false,
+      "reviewed": true,
       "crossing": null
     },
     {
@@ -3444,22 +3438,6 @@
       "reviewed": true
     },
     {
-      "id": "s200",
-      "from": "n015",
-      "to": "n143",
-      "source": {
-        "track": "2026-07-25-afternoon-ride",
-        "startIndex": 1572,
-        "endIndex": 2028
-      },
-      "name": "Ballard to Edmonds S",
-      "crossing": null,
-      "steepness": "flat",
-      "protection": "unprotected",
-      "surroundings": "plain",
-      "reviewed": true
-    },
-    {
       "id": "s201",
       "from": "n143",
       "to": "n144",
@@ -3468,7 +3446,7 @@
         "startIndex": 458,
         "endIndex": 1700
       },
-      "name": "Ballard to Edmonds N",
+      "name": "Bitter Lake to Edmonds",
       "crossing": null,
       "steepness": "rolling",
       "protection": "unprotected",
@@ -3486,10 +3464,10 @@
       },
       "name": "Edmonds to Lake Ballinger",
       "crossing": null,
-      "steepness": "flat",
+      "steepness": "rolling",
       "protection": "unprotected",
       "surroundings": "plain",
-      "reviewed": false
+      "reviewed": true
     },
     {
       "id": "s203",
@@ -3535,9 +3513,9 @@
       "name": "Government to Discovery",
       "crossing": null,
       "steepness": "flat",
-      "protection": "unprotected",
+      "protection": "bikeLane",
       "surroundings": "plain",
-      "reviewed": false
+      "reviewed": true
     },
     {
       "id": "s206",
@@ -3904,6 +3882,86 @@
       "steepness": "rolling",
       "protection": "bikeLane",
       "surroundings": "plain",
+      "reviewed": true,
+      "crossing": null
+    },
+    {
+      "id": "s229",
+      "from": "n015",
+      "to": "n161",
+      "source": {
+        "track": "2026-07-25-afternoon-ride",
+        "startIndex": 1572,
+        "endIndex": 1698
+      },
+      "name": "Crown Hill",
+      "steepness": "flat",
+      "protection": "unprotected",
+      "surroundings": "plain",
+      "reviewed": true,
+      "crossing": null
+    },
+    {
+      "id": "s230",
+      "from": "n161",
+      "to": "n143",
+      "source": {
+        "track": "2026-07-25-afternoon-ride",
+        "startIndex": 1698,
+        "endIndex": 2028
+      },
+      "name": "Carkeek",
+      "steepness": "flat",
+      "protection": "unprotected",
+      "surroundings": "plain",
+      "reviewed": true,
+      "crossing": null
+    },
+    {
+      "id": "s231",
+      "from": "n069",
+      "to": "n160",
+      "source": {
+        "track": "2026-07-25-afternoon-ride",
+        "startIndex": 1078,
+        "endIndex": 1167
+      },
+      "name": "Golden Gardens Climb Alt W",
+      "steepness": "steep",
+      "protection": "unprotected",
+      "surroundings": "beautiful",
+      "reviewed": true,
+      "crossing": null
+    },
+    {
+      "id": "s232",
+      "from": "n160",
+      "to": "n013",
+      "source": {
+        "track": "2026-07-25-afternoon-ride",
+        "startIndex": 1167,
+        "endIndex": 1390
+      },
+      "name": "Golden Gardens Climb Alt E",
+      "steepness": "steep",
+      "protection": "unprotected",
+      "surroundings": "pleasant",
+      "reviewed": true,
+      "crossing": null
+    },
+    {
+      "id": "s233",
+      "from": "n160",
+      "to": "n161",
+      "source": {
+        "track": "cruisin-with-chris",
+        "startIndex": 987,
+        "endIndex": 1241
+      },
+      "name": "Golden Gardens to Carkeek",
+      "steepness": "rolling",
+      "protection": "unprotected",
+      "surroundings": "pleasant",
       "reviewed": true,
       "crossing": null
     }
